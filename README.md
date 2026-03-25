@@ -35,3 +35,5 @@ The dashboard can also be extended with portfolio management features, allowing 
 This project demonstrates how frontend technologies can be used to create interactive dashboards for data visualization. It serves as a practical example for students to understand how financial systems display and manage stock data.
 
 The project highlights the importance of graphical representation in simplifying complex information and provides a strong foundation for developing real-world web applications in the domain of finance and data visualization.
+
+<img width="1919" height="979" alt="Screenshot 2026-03-12 185740" src="https://github.com/user-attachments/assets/3278aeb1-c37d-46a5-bcf8-7a5466b7ff5a" />
